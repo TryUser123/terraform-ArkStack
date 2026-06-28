@@ -1,0 +1,61 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="i7A7Heo7ibIWWSE8XkpH">
+    <mxGraphModel dx="981" dy="502" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="TSTIOaQMkoJPNu5havEr-1" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" value="Internet" vertex="1">
+          <mxGeometry height="80" width="120" x="350" as="geometry" />
+        </mxCell>
+        <mxCell id="TSTIOaQMkoJPNu5havEr-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="VPC&lt;div&gt;10.0.0.0/16&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="640" width="700" x="70" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="TSTIOaQMkoJPNu5havEr-2" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" value="Internet Gateway" vertex="1">
+          <mxGeometry height="80" width="140" x="340" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="TSTIOaQMkoJPNu5havEr-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Public Subnet A&lt;div&gt;10.0.1.0/24&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="210" x="160" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="TSTIOaQMkoJPNu5havEr-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Second Public Subnet&lt;div&gt;10.0.2.0/24&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="210" x="520" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="TSTIOaQMkoJPNu5havEr-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Load Balancer" vertex="1">
+          <mxGeometry height="30" width="120" x="200" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="TSTIOaQMkoJPNu5havEr-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;" value="Private Subnet B&lt;div&gt;10.0.101.0/24&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="180" width="540" x="160" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="TSTIOaQMkoJPNu5havEr-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;EC2 instance ( Ubuntu 24.04 &lt;br/&gt;LTS OS)&lt;/div&gt;Nginx service with the Docker container" vertex="1">
+          <mxGeometry height="80" width="210" x="330" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="TSTIOaQMkoJPNu5havEr-9" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.506;entryY=0.105;entryDx=0;entryDy=0;entryPerimeter=0;" target="TSTIOaQMkoJPNu5havEr-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="410" y="80" as="sourcePoint" />
+            <mxPoint x="460" y="30" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TSTIOaQMkoJPNu5havEr-12" edge="1" parent="1" source="TSTIOaQMkoJPNu5havEr-2" style="endArrow=classic;html=1;rounded=0;exitX=0.55;exitY=0.95;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="TSTIOaQMkoJPNu5havEr-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="270" as="sourcePoint" />
+            <mxPoint x="450" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TSTIOaQMkoJPNu5havEr-13" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="TSTIOaQMkoJPNu5havEr-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="420" y="180" as="sourcePoint" />
+            <mxPoint x="421" y="208" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TSTIOaQMkoJPNu5havEr-15" edge="1" parent="1" source="TSTIOaQMkoJPNu5havEr-3" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="TSTIOaQMkoJPNu5havEr-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="470" as="sourcePoint" />
+            <mxPoint x="450" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4uA43F8Gb2M7jY9idQE--2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="NAT Gateway" vertex="1">
+          <mxGeometry height="30" width="120" x="200" y="410" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
